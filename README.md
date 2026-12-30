@@ -50,7 +50,11 @@ done
 
 ## Licence
 
-The code is under the [MIT licence](LICENSE). The data is not: it comes from the sources below, under their own terms.
+The code is under the [MIT licence](LICENSE).
+
+The forecasts are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/): credit River Level Outlook (flood.habrt.com) and share adaptations under the same terms.
+
+The source data keeps its own terms:
 
 - Environment Agency: levels, flood messages and flood areas. Contains public sector information licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
 - Natural Resources Wales: levels in Wales. Contains Natural Resources Wales information © Natural Resources Wales and Database Right. Open Government Licence v3.0.
