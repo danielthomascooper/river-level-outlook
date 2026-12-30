@@ -1,0 +1,19 @@
+/node_modules
+/.next/
+/out/
+.vercel
+.env*
+.DS_Store
+*.pem
+*.log
+*.tsbuildinfo
+next-env.d.ts
+
+# written by scripts/build-data.mjs before every build
+/public/data/v1/stations/
+/public/data/v1/map.json
+/public/data/v1/rivers_index.json
+
+# served from its own deployment
+/public/data/v1/hourly/
+/public/data/h1/

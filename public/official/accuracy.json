@@ -1,0 +1,34 @@
+{
+ "v": 1,
+ "lead_h": 24,
+ "band": "q95",
+ "cut": 0.3,
+ "winters": [
+  "2022-23",
+  "2025-26"
+ ],
+ "months": "October to March",
+ "passed_high_any_message": 0.411,
+ "alert": {
+  "events": 2166,
+  "shown": 0.756,
+  "interval": [
+   0.699,
+   0.803
+  ],
+  "one_gauge": 0.667,
+  "one_gauge_events": 436,
+  "quiet": 0.208
+ },
+ "warning": {
+  "events": 545,
+  "shown": 0.872,
+  "interval": [
+   0.816,
+   0.908
+  ],
+  "one_gauge": 0.867,
+  "one_gauge_events": 412,
+  "quiet": 0.141
+ }
+}
